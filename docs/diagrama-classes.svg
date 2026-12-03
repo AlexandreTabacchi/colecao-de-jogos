@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1740" height="1060" viewBox="0 0 1740 1060" role="img" aria-label="Diagrama de classes UML de Coleção de Jogos">
+<defs><marker id="inherit" markerWidth="15" markerHeight="14" refX="14" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M14 7 L1 1 L1 13 Z" fill="white" stroke="#52657a" stroke-width="1.5"/></marker><marker id="dependency" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#52657a" stroke-width="1.5"/></marker></defs>
+<rect width="1740" height="1060" fill="#ffffff"/>
+<text x="45" y="48" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#18283b">Coleção de Jogos — Diagrama de classes UML</text>
+<text x="45" y="79" font-family="Arial, sans-serif" font-size="17" fill="#52657a">Modelo final · pacote school.sptech</text>
+<polyline points="340,273 340,405" stroke="#52657a" stroke-width="1.8" fill="none" stroke-dasharray="7 5"/>
+<polyline points="335.0,394.0 340,405 345.0,394.0" stroke="#52657a" stroke-width="1.5" fill="none"/>
+<polyline points="340,563 340,710" stroke="#52657a" stroke-width="1.8" fill="none" stroke-dasharray="7 5"/>
+<polyline points="335.0,699.0 340,710 345.0,699.0" stroke="#52657a" stroke-width="1.5" fill="none"/>
+<polyline points="635,190 760,190" stroke="#52657a" stroke-width="1.8" fill="none" stroke-dasharray="7 5"/>
+<polyline points="749.0,195.0 760,190 749.0,185.0" stroke="#52657a" stroke-width="1.5" fill="none"/>
+<polyline points="635,480 760,480" stroke="#52657a" stroke-width="1.8" fill="none" stroke-dasharray="7 5"/>
+<polyline points="749.0,485.0 760,480 749.0,475.0" stroke="#52657a" stroke-width="1.5" fill="none"/>
+<polyline points="1295,225 1420,225" stroke="#52657a" stroke-width="1.8" fill="none" stroke-dasharray="7 5"/>
+<polyline points="1409.0,230.0 1420,225 1409.0,220.0" stroke="#52657a" stroke-width="1.5" fill="none"/>
+<polyline points="932.5,675 932.5,557.0" stroke="#52657a" stroke-width="1.8" fill="none"/>
+<polygon points="932.5,543 939.5,557.0 925.5,557.0" fill="#ffffff" stroke="#52657a" stroke-width="1.5"/>
+<polyline points="1457.5,675 1457.5,635 1155,635 1155.0,557.0" stroke="#52657a" stroke-width="1.8" fill="none"/>
+<polygon points="1155,543 1162.0,557.0 1148.0,557.0" fill="#ffffff" stroke="#52657a" stroke-width="1.5"/>
+<rect x="45" y="115" width="590" height="158" fill="white" stroke="#275f60" stroke-width="1.4"/>
+<rect x="45" y="115" width="590" height="42" fill="#dcefed" stroke="#275f60" stroke-width="1.4"/>
+<text x="340.0" y="142" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#18283b">Main</text>
+<line x1="45" x2="635" y1="157" y2="157" stroke="#275f60" stroke-width="1.4"/>
+<text x="58" y="179" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ main(args: String[]): void {static}</text>
+<text x="58" y="199" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">- cadastrarJogo(scanner: Scanner,</text>
+<text x="58" y="219" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">       jogoDAO: JogoDAO): void {static}</text>
+<text x="58" y="239" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">- selecionarGenero(scanner: Scanner): Genero {static}</text>
+<text x="58" y="259" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">- exibirJogos(jogos: List&lt;Jogo&gt;): void {static}</text>
+<rect x="45" y="405" width="590" height="158" fill="white" stroke="#275f60" stroke-width="1.4"/>
+<rect x="45" y="405" width="590" height="42" fill="#dcefed" stroke="#275f60" stroke-width="1.4"/>
+<text x="340.0" y="432" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#18283b">JogoDAO</text>
+<line x1="45" x2="635" y1="447" y2="447" stroke="#275f60" stroke-width="1.4"/>
+<text x="58" y="469" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ cadastrar(jogo: Jogo): void</text>
+<text x="58" y="489" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ listar(): List&lt;Jogo&gt;</text>
+<text x="58" y="509" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ buscarPorTitulo(titulo: String): List&lt;Jogo&gt;</text>
+<text x="58" y="529" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ buscarPorGenero(genero: Genero): List&lt;Jogo&gt;</text>
+<text x="58" y="549" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">- consultar(sql: String, parametro: String): List&lt;Jogo&gt;</text>
+<rect x="45" y="710" width="590" height="154" fill="white" stroke="#275f60" stroke-width="1.4"/>
+<rect x="45" y="710" width="590" height="42" fill="#dcefed" stroke="#275f60" stroke-width="1.4"/>
+<text x="340.0" y="737" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#18283b">Conexao</text>
+<line x1="45" x2="635" y1="752" y2="752" stroke="#275f60" stroke-width="1.4"/>
+<text x="58" y="774" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">- URL: String {static, readOnly}</text>
+<text x="58" y="794" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">- USUARIO: String {static, readOnly}</text>
+<text x="58" y="814" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">- SENHA: String {static, readOnly}</text>
+<line x1="45" x2="635" y1="828" y2="828" stroke="#275f60" stroke-width="1.4"/>
+<text x="58" y="850" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ conectar(): Connection {static}</text>
+<rect x="760" y="115" width="535" height="428" fill="white" stroke="#345b89" stroke-width="1.4"/>
+<rect x="760" y="115" width="535" height="56" fill="#e1eaf7" stroke="#345b89" stroke-width="1.4"/>
+<text x="1027.5" y="134" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#52657a">«abstract»</text>
+<text x="1027.5" y="157" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#18283b" font-style="italic">Jogo</text>
+<line x1="760" x2="1295" y1="171" y2="171" stroke="#345b89" stroke-width="1.4"/>
+<text x="773" y="193" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">- id: Integer</text>
+<text x="773" y="213" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">- titulo: String</text>
+<text x="773" y="233" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">- genero: Genero</text>
+<text x="773" y="253" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">- plataforma: String</text>
+<text x="773" y="273" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">- anoLancamento: Integer</text>
+<text x="773" y="293" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">- preco: Double</text>
+<line x1="760" x2="1295" y1="307" y2="307" stroke="#345b89" stroke-width="1.4"/>
+<text x="773" y="329" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ Jogo(id: Integer, titulo: String, genero: Genero,</text>
+<text x="773" y="349" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">       plataforma: String, anoLancamento: Integer,</text>
+<text x="773" y="369" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">       preco: Double)</text>
+<text x="773" y="389" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ getId(): Integer</text>
+<text x="773" y="409" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ getTitulo(): String</text>
+<text x="773" y="429" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ getGenero(): Genero</text>
+<text x="773" y="449" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ getPlataforma(): String</text>
+<text x="773" y="469" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ getAnoLancamento(): Integer</text>
+<text x="773" y="489" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ getPreco(): Double</text>
+<text x="773" y="509" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve" font-style="italic">+ getTipo(): String {abstract}</text>
+<text x="773" y="529" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ toString(): String</text>
+<rect x="1420" y="115" width="250" height="232" fill="white" stroke="#5f6c7b" stroke-width="1.4"/>
+<rect x="1420" y="115" width="250" height="56" fill="#eef0f4" stroke="#5f6c7b" stroke-width="1.4"/>
+<text x="1545.0" y="134" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#52657a">«enumeration»</text>
+<text x="1545.0" y="157" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#18283b">Genero</text>
+<line x1="1420" x2="1670" y1="171" y2="171" stroke="#5f6c7b" stroke-width="1.4"/>
+<text x="1433" y="193" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">ACAO</text>
+<text x="1433" y="213" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">AVENTURA</text>
+<text x="1433" y="233" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">RPG</text>
+<text x="1433" y="253" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">ESTRATEGIA</text>
+<text x="1433" y="273" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">CORRIDA</text>
+<text x="1433" y="293" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">ESPORTE</text>
+<text x="1433" y="313" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">SIMULACAO</text>
+<text x="1433" y="333" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">TERROR</text>
+<rect x="685" y="675" width="495" height="274" fill="white" stroke="#345b89" stroke-width="1.4"/>
+<rect x="685" y="675" width="495" height="42" fill="#e1eaf7" stroke="#345b89" stroke-width="1.4"/>
+<text x="932.5" y="702" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#18283b">JogoFisico</text>
+<line x1="685" x2="1180" y1="717" y2="717" stroke="#345b89" stroke-width="1.4"/>
+<text x="698" y="739" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">- tipoMidia: String</text>
+<text x="698" y="759" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">- estadoConservacao: String</text>
+<line x1="685" x2="1180" y1="773" y2="773" stroke="#345b89" stroke-width="1.4"/>
+<text x="698" y="795" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ JogoFisico(id: Integer, titulo: String,</text>
+<text x="698" y="815" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">       genero: Genero, plataforma: String,</text>
+<text x="698" y="835" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">       anoLancamento: Integer, preco: Double,</text>
+<text x="698" y="855" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">       tipoMidia: String, estadoConservacao: String)</text>
+<text x="698" y="875" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ getTipoMidia(): String</text>
+<text x="698" y="895" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ getEstadoConservacao(): String</text>
+<text x="698" y="915" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ getTipo(): String</text>
+<text x="698" y="935" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ toString(): String</text>
+<rect x="1205" y="675" width="505" height="274" fill="white" stroke="#345b89" stroke-width="1.4"/>
+<rect x="1205" y="675" width="505" height="42" fill="#e1eaf7" stroke="#345b89" stroke-width="1.4"/>
+<text x="1457.5" y="702" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#18283b">JogoDigital</text>
+<line x1="1205" x2="1710" y1="717" y2="717" stroke="#345b89" stroke-width="1.4"/>
+<text x="1218" y="739" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">- lojaDigital: String</text>
+<text x="1218" y="759" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">- tamanhoGB: Double</text>
+<line x1="1205" x2="1710" y1="773" y2="773" stroke="#345b89" stroke-width="1.4"/>
+<text x="1218" y="795" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ JogoDigital(id: Integer, titulo: String,</text>
+<text x="1218" y="815" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">       genero: Genero, plataforma: String,</text>
+<text x="1218" y="835" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">       anoLancamento: Integer, preco: Double,</text>
+<text x="1218" y="855" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">       lojaDigital: String, tamanhoGB: Double)</text>
+<text x="1218" y="875" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ getLojaDigital(): String</text>
+<text x="1218" y="895" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ getTamanhoGB(): Double</text>
+<text x="1218" y="915" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ getTipo(): String</text>
+<text x="1218" y="935" font-family="DejaVu Sans Mono, monospace" font-size="14.5" fill="#18283b" xml:space="preserve">+ toString(): String</text>
+<line x1="45" y1="995" x2="1710" y2="995" stroke="#d0d9e2" stroke-width="1"/>
+<text x="45" y="1028" font-family="Arial, sans-serif" font-size="16" fill="#52657a"><tspan font-weight="700">Legenda:</tspan> triângulo vazio = herança · seta tracejada = dependência · + público / − privado</text>
+</svg>

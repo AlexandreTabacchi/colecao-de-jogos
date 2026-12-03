@@ -1,6 +1,6 @@
 package school.sptech;
 
-public class Jogo {
+public abstract class Jogo {
 
     private final Integer id;
     private final String titulo;
@@ -9,9 +9,7 @@ public class Jogo {
     private final Integer anoLancamento;
     private final Double preco;
 
-    public Jogo(Integer id, String titulo, Genero genero,
-                String plataforma, Integer anoLancamento,
-                Double preco) {
+    public Jogo(Integer id, String titulo, Genero genero, String plataforma, Integer anoLancamento, Double preco) {
         this.id = id;
         this.titulo = titulo;
         this.genero = genero;
@@ -43,6 +41,8 @@ public class Jogo {
     public Double getPreco() {
         return preco;
     }
+
+    public abstract String getTipo();
 
     @Override
     public String toString() {
