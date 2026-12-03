@@ -1,17 +1,12 @@
-# colecao-de-jogos
-Sistema de gerenciamento de coleção de jogos em Java.
-
 # Coleção de Jogos
 
 ## Sobre o projeto
 
-Sistema de gerenciamento de coleção de jogos desenvolvido
-em Java para a Atividade Exploratória Individual da SPTech.
+Sistema de gerenciamento de coleção de jogos desenvolvido em Java para a Atividade Exploratória Individual da SPTech.
 
-O projeto tem como objetivo aplicar conceitos de programação
-orientada a objetos e integração com banco de dados.
+O projeto tem como objetivo aplicar conceitos de programação orientada a objetos e integração com banco de dados.
 
-## Funcionalidades
+## Funcionalidades previstas
 
 - Cadastro de jogos físicos e digitais.
 - Listagem de jogos cadastrados.
@@ -23,10 +18,10 @@ orientada a objetos e integração com banco de dados.
 
 - Java 25
 - Maven
-- MySQL
-- JDBC
+- MySQL (previsto)
+- JDBC (previsto)
 
-## Conceitos aplicados
+## Conceitos previstos
 
 - Encapsulamento
 - Herança
@@ -37,4 +32,8 @@ orientada a objetos e integração com banco de dados.
 
 ## Status
 
-Em desenvolvimento.
+Em desenvolvimento. Estrutura inicial do projeto configurada.
+
+## Como executar
+
+Abra o arquivo `pom.xml` como projeto Maven no IntelliJ IDEA, selecione o JDK 25 e execute a classe `school.sptech.Main`.
