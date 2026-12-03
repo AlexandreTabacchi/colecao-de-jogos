@@ -21,7 +21,7 @@ orientada a objetos e integração com banco de dados.
 
 ## Tecnologias
 
-- Java 21
+- Java 25
 - Maven
 - MySQL
 - JDBC
